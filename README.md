@@ -200,6 +200,7 @@ A curated collection of 100+ **Awesome NoCode and LowCode tools, platforms, and 
 
 ## <h2 id="email">Email ✉️</h2>
 
+- [FairValid](https://fairvalid.com) – Browser-based email list verification before outreach, with valid, invalid, unknown and catch-all results.
 - [Mailchimp](https://mailchimp.com) – Email marketing and automation for businesses of all sizes.
 - [Sendgrid](https://sendgrid.com) – Reliable API-based email delivery for transactional and bulk emails.
 - [Substack](https://substack.com/) – Write and monetize newsletters with built-in payments.
