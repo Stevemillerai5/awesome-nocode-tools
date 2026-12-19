@@ -105,6 +105,7 @@ A curated collection of 100+ **Awesome NoCode and LowCode tools, platforms, and 
 - [Phantombuster](https://phantombuster.com/) – No-code scrapers and bots for social media, lead gen, and automation.
 - [Simple Scraper](https://simplescraper.io) – Turn websites into structured APIs without coding.
 - [ActionDesk](https://actiondesk.io) – Run live database queries inside a spreadsheet interface.
+- [Momentum AI Managed Agents](https://agents.needmomentum.com) - Managed 24/7 AI operators for lead response, qualification, booking, CRM sync, and operational workflow automation with human approval gates.
 
 ## <h2 id="business-apps">Business Apps 💼</h2>
 
