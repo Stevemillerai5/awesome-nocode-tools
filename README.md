@@ -273,6 +273,7 @@ A curated collection of 100+ **Awesome NoCode and LowCode tools, platforms, and 
 - [Hotjar](https://hotjar.com) – Heatmaps, recordings, and feedback for user insights.
 - [Ship](https://producthunt.com/ship) – Product launch toolkit with landing pages and email capture.
 - [FORTVISION](https://fortvision.com/) – Interactive marketing experiences like quizzes and carousels.
+- [Sofia](https://www.sofia-post.com/en/integrations/whatsapp) – Draft captions and schedule social posts from photos sent through WhatsApp.
 
 ## <h2 id="mobile-apps">Mobile Apps 📱</h2>
 
