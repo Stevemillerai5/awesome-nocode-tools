@@ -192,6 +192,7 @@ A curated collection of 100+ **Awesome NoCode and LowCode tools, platforms, and 
 
 - [Shopify](https://shopify.com) – Industry-leading ecommerce platform with powerful customization.
 - [Gumroad](https://gumroad.com) – Sell digital products, memberships, or downloads.
+- [Krei](https://krei.app/) – Create an online store from a spreadsheet without writing code.
 - [Podia](https://podia.com) – Sell courses, memberships, webinars, and downloads.
 - [Big Cartel](https://www.bigcartel.com/) – Easy storefront setup for creative brands.
 - [Sellfy](https://sellfy.com) – All-in-one platform for creators selling digital or physical products.
