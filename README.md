@@ -131,6 +131,7 @@ A curated collection of 100+ **Awesome NoCode and LowCode tools, platforms, and 
 
 ## <h2 id="chatbots">Chatbots 🤖</h2>
 
+- [ChatPine](https://chatpine.com/) – Build a website chatbot from FAQs and let a teammate take over a conversation in the same thread.
 - [Intercom](https://www.intercom.com) – Customer service platform with built-in chatbot and live chat support.
 - [YourGPT](https://yourgpt.ai) – AI-first platform to build no-code chatbots for support, sales, and automation.
 - [Ada](https://www.ada.cx) – No-code AI chatbot platform built for CX automation at scale.
@@ -211,6 +212,7 @@ A curated collection of 100+ **Awesome NoCode and LowCode tools, platforms, and 
 
 ## <h2 id="forms">Forms 📝</h2>
 
+- [FormPine](https://formpine.com/) – Create a form from a list of questions and collect responses and attachments through a public link.
 - [Tally](https://tally.so) – Notion-style form builder with powerful features and unlimited responses.
 - [Typeform](https://typeform.com) – Beautiful, conversational forms and surveys.
 - [Paperform](https://paperform.co) – Highly customizable forms that feel like landing pages.
